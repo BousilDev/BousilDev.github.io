@@ -19,7 +19,17 @@ export const profileCardProps: ProfileCardProps[] = [
 export const CVData: CVItem[] = [
   {
     header: "Education",
-    content: "Aalto University Computer Science (2023 - 2028)",
+    content: (
+      <p>
+        Currently studying 1st year of Master's programme in Quantum-Aware
+        Software Systems with minor in Space Sciences and Technology at Aalto
+        University.
+        <br></br>
+        <br></br>
+        Bachelor of Science (Technology) Aalto University 2023–2026 : Major in
+        Computer Science, Minor in Quantum Technology.
+      </p>
+    ),
   },
   {
     header: "Experience",
@@ -40,7 +50,7 @@ export const CVData: CVItem[] = [
   {
     header: "Skills",
     content:
-      "Scala, C/C++, Python, JS/TS (Node, React), Java, SQL, Docker, AWS, MongoDB",
+      "Scala, C/C++, Python, JS/TS (Node, React), Java, SQL, Docker, Kubernetes, Helm, AWS, Google Cloud, MongoDB",
   },
   {
     header: "Languages",
